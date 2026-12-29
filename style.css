@@ -1,0 +1,52 @@
+*{box-sizing:border-box}
+body{margin:0;background:#FBFAF7;color:#1B1B18;font-family:Inter,system-ui,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0}
+.btn{background:#F2C48D;color:#12392B;font-weight:700;padding:12px 20px;border-radius:8px;display:inline-block}
+.btn:hover{filter:brightness(1.08)}
+.btn.big{font-size:17px;padding:16px 28px}
+.nav{background:#12392B;color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:14px 5vw}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{background:#FBFAF7;border-radius:10px;padding:4px;display:block}
+.logo img{display:block;width:64px;height:52px;object-fit:contain}
+.name{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:22px}
+.nav nav{display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-weight:500;font-size:15px}
+.hero{position:relative;min-height:560px;display:flex;align-items:center;color:#fff;background:linear-gradient(rgba(10,38,28,.62),rgba(10,38,28,.62)),url(images/lakeside.jpg) center 45%/cover}
+.hero-in{max-width:1100px;width:100%;margin:0 auto;padding:80px 5vw}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.16em;color:#F2C48D;margin:0 0 22px}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;max-width:760px;margin-bottom:22px}
+.lead{font-size:20px;max-width:640px;color:#F3EBDD;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.ghost{border:2px solid #fff;font-weight:600;font-size:17px;padding:14px 26px;border-radius:8px}
+.strip{background:#F3EBDD;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 48px;padding:22px 5vw;font-weight:600;color:#12392B}
+.wrap{max-width:1168px;margin:0 auto;padding:72px 5vw 20px}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.14em;color:#A8480F;margin:0 0 8px}
+h2{font-size:clamp(30px,4vw,40px);color:#12392B}
+.sub{font-size:17px;color:#4A4A44;max-width:680px;margin:8px 0 28px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #DAD7CE;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:22px;color:#12392B}
+.card p{margin:0;font-size:15px;color:#4A4A44;flex:1}
+.price{display:flex;align-items:baseline;gap:10px}
+.price b{font-size:26px;color:#12392B}
+.price span{font-size:14px;color:#5F5F58}
+.addon{background:#F3EBDD;border:0}
+.addon .kicker{flex:none}
+.tour{background:#12392B;color:#fff;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.tour small{font-size:12px;font-weight:600;letter-spacing:.1em;color:#F2C48D;text-transform:uppercase}
+.tour h3{font-size:26px}
+.tour p{margin:0;font-size:15px;color:#E7EFEA;flex:1}
+.tp{display:flex;flex-wrap:wrap;gap:28px;border-top:1px solid rgba(242,196,141,.5);padding-top:14px}
+.tp div{display:flex;flex-direction:column}
+.tp b{font-size:24px}
+.tp span{font-size:13px;color:#E7EFEA}
+.wrap#tours{padding-bottom:72px}
+.book{background:#F3EBDD;padding:72px 5vw}
+.book-in{max-width:1040px;margin:0 auto}
+.book h2{margin-bottom:28px}
+.final{background:#12392B;color:#fff;padding:72px 5vw;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.final h2{color:#fff;font-size:clamp(30px,4.5vw,44px)}
+.final p{margin:0;font-size:18px;max-width:560px;color:#E7EFEA}
+.tel{font-size:22px;font-weight:600}
+footer{background:#0c281e;color:#C9D8D0;padding:24px 5vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
