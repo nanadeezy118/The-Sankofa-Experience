@@ -58,3 +58,14 @@ footer{background:#0c281e;color:#C9D8D0;padding:24px 5vw;display:flex;flex-wrap:
 .promo p{color:#E7EFEA}
 .promo .kicker{color:#F2C48D}
 .promo-link{font-weight:600;align-self:center;text-decoration:underline}
+
+.feedback{display:flex;flex-wrap:wrap;gap:32px 56px;align-items:flex-start;padding-bottom:72px}
+.feedback>div{flex:1 1 300px}
+.feedback .note{font-size:15px;color:#4A4A44}
+.feedback form{flex:1.4 1 300px;min-width:0;background:#fff;border:1px solid #DAD7CE;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.kind{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.kind legend{font-size:14px;font-weight:600;padding:0;margin-bottom:8px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.field[hidden]{display:none}
+.field input,.field select,.field textarea{font:400 16px Inter,system-ui,sans-serif;width:100%;padding:12px 14px;border:1px solid #8A8880;border-radius:8px;background:#fff;color:#1B1B18}
+.feedback button{border:0;cursor:pointer;font-family:inherit;background:#12392B;color:#fff}

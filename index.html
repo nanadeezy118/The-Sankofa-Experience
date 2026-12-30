@@ -12,7 +12,7 @@
 <body>
 <header class="nav">
 <div class="brand"><span class="logo"><img src="images/logo.png" alt="The Sankofa Experience logo"></span><span class="name">The Sankofa Experience</span></div>
-<nav><a href="#rides">Rides</a><a href="#tours">Heritage Tours</a><a href="#book">How to book</a><a class="btn" href="https://wa.me/message/VUJUUZ2WJLP2E1">Book on WhatsApp</a></nav>
+<nav><a href="#rides">Rides</a><a href="#tours">Heritage Tours</a><a href="#book">How to book</a><a href="#reviews">Reviews</a><a class="btn" href="https://wa.me/message/VUJUUZ2WJLP2E1">Book on WhatsApp</a></nav>
 </header>
 <section class="hero">
 <div class="hero-in">
@@ -48,6 +48,23 @@
 <div class="card"><p class="kicker">2. PAY</p><p>Sendwave, Mobile Money (MTN MoMo or Telecel Cash), or USD/GHS bank transfer.</p></div>
 <div class="card"><p class="kicker">3. CHANGE PLANS</p><p>Free date or time changes up to 48 hours before service, subject to vehicle availability.</p></div>
 </div></div></section>
+<section class="wrap feedback" id="reviews">
+<div>
+<p class="kicker">REVIEWS &amp; SUGGESTIONS</p><h2>Tell us how we did</h2>
+<p class="sub">Travelled with us? Leave a review. Have an idea for a new tour or a better ride? We would love to hear it.</p>
+<p class="note">Your message opens in WhatsApp. Check it, then press send.</p>
+</div>
+<form id="fb">
+<fieldset class="kind"><legend>What would you like to send?</legend>
+<label><input type="radio" name="kind" value="Review" checked> Review</label>
+<label><input type="radio" name="kind" value="Suggestion"> Suggestion</label></fieldset>
+<label class="field" id="rating">Your rating
+<select name="rating"><option value="">Choose a rating</option><option value="5">5 stars, excellent</option><option value="4">4 stars, good</option><option value="3">3 stars, okay</option><option value="2">2 stars, poor</option><option value="1">1 star, very poor</option></select></label>
+<label class="field">Your name (optional)<input type="text" name="who" autocomplete="name" maxlength="80"></label>
+<label class="field">Your message<textarea name="message" rows="4" maxlength="1000" required></textarea></label>
+<button class="btn big" type="submit">Send on WhatsApp</button>
+</form>
+</section>
 <section class="final">
 <h2>Akwaaba. Ready to book?</h2>
 <p>Message us on WhatsApp or call to lock in your dates. Rates are valid through January 2027.</p>
@@ -55,5 +72,23 @@
 <a class="tel" href="tel:+233257457856">+233 257 457 856</a>
 </section>
 <footer><span>The Sankofa Experience · Accra, Greater Accra Region, Ghana</span><span>Sankofa: "go back and get it."</span></footer>
+<script>
+(function () {
+  var form = document.getElementById('fb');
+  var rating = document.getElementById('rating');
+  form.addEventListener('change', function () {
+    rating.hidden = form.elements.kind.value !== 'Review';
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    var lines = [f.kind.value + ' for The Sankofa Experience'];
+    if (f.kind.value === 'Review' && f.rating.value) lines.push('Rating: ' + f.rating.value + ' out of 5');
+    lines.push(f.message.value.trim());
+    if (f.who.value.trim()) lines.push('From: ' + f.who.value.trim());
+    window.location.href = 'https://wa.me/233257457856?text=' + encodeURIComponent(lines.join('\n'));
+  });
+})();
+</script>
 </body>
 </html>
