@@ -69,3 +69,10 @@ footer{background:#0c281e;color:#C9D8D0;padding:24px 5vw;display:flex;flex-wrap:
 .field[hidden]{display:none}
 .field input,.field select,.field textarea{font:400 16px Inter,system-ui,sans-serif;width:100%;padding:12px 14px;border:1px solid #8A8880;border-radius:8px;background:#fff;color:#1B1B18}
 .feedback button{border:0;cursor:pointer;font-family:inherit;background:#12392B;color:#fff}
+
+.about>p:not(.kicker),.about>ul{max-width:760px;font-size:17px;line-height:1.65;color:#4A4A44}
+.about>h2{margin-bottom:20px}
+.about .grid2{margin:28px 0}
+.about .why{font-size:26px;color:#12392B;margin:28px 0 8px}
+.about ul{padding-left:20px}
+.about li{margin-bottom:10px}
